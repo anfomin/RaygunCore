@@ -5,6 +5,7 @@
     <Platform Name="x86" />
   </Configurations>
   <Folder Name="/Root/">
+    <File Path="global.json" />
     <File Path="LICENSE" />
     <File Path="publish.sh" />
     <File Path="RaygunCore.props" />

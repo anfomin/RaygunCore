@@ -49,12 +49,11 @@ public class RaygunLogger(Lazy<IRaygunClient> client, string? category = null) :
 		}
 	}
 
-	static RaygunSeverity GetSeverity(LogLevel logLevel)
-		=> logLevel switch
-		{
-			LogLevel.Warning => RaygunSeverity.Warning,
-			LogLevel.Error => RaygunSeverity.Error,
-			LogLevel.Critical => RaygunSeverity.Critical,
-			_ => throw new NotSupportedException($"LogLevel {logLevel} is not supported")
-		};
+	static RaygunSeverity GetSeverity(LogLevel logLevel) => logLevel switch
+	{
+		LogLevel.Warning => RaygunSeverity.Warning,
+		LogLevel.Error => RaygunSeverity.Error,
+		LogLevel.Critical => RaygunSeverity.Critical,
+		_ => throw new NotSupportedException($"LogLevel {logLevel} is not supported")
+	};
 }
